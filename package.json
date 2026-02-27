@@ -8,7 +8,7 @@
   },
   "dependencies": {
     "@mdi/font": "^7.0.0",
-    "axios": "^1.12.2",
+    "axios": "^1.13.5",
     "colorjs.io": "^0.6.0-alpha.1",
     "vue": "^3.2.0",
     "vue-router": "^4.0.0",
